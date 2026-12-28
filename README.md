@@ -1,4 +1,10 @@
-# Social Poster
+# Multi-Platform Social Poster
+
+| Name | Enrollment |
+|---|---|
+| Ibtesam Haider Cheema | 02-136232-020 |
+
+BS Artificial Intelligence, Bahria University Karachi Campus · **[Project report (PDF)](<Multi-Platform Social Poster - Ibtesam Haider Cheema - 02-136232-020.pdf>)**
 
 One command posts the same caption and image to Facebook, Instagram, Threads, X
 and LinkedIn through their official APIs.
